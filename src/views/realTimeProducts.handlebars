@@ -1,0 +1,22 @@
+<main class="main">
+
+<h1>Productos en tiempo real</h1>
+
+<form id="productForm">
+  <input type="text" name="title" placeholder="Título" required>
+  <input type="number" name="price" placeholder="Precio" required>
+  <button type="submit">Agregar producto</button>
+</form>
+
+<ul id="list-products">
+  {{#each products}}
+    <li>
+      {{this.title}} - ${{this.price}}
+      <button class="delete-btn" data-title="{{this.title}}">Eliminar</button>
+    </li>
+  {{/each}}
+</ul>
+</main>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="/js/realTimeProducts.js"></script>

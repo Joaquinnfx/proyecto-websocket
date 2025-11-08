@@ -1,0 +1,17 @@
+<main class="main">
+<h1>Lista de productos</h1>
+
+<ul class="list-products">
+  {{#if products.length}}
+    {{#each products}}
+      <li>{{this.title}} - ${{this.price}}</li>
+    {{/each}}
+  {{else}}
+    <li>No hay productos cargados</li>
+  {{/if}}
+</ul>
+
+<p>Para ver la versión en tiempo real, visitá 
+  <a href="/products">/products</a>.
+</p>
+</main>
